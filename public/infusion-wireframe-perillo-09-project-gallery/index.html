@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Expandable Project Gallery — Infusion</title>
+    <link rel="icon" href="assets/icons/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer="" src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script
+      defer=""
+      src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"
+    ></script>
+    <script defer="" src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+    <script defer="" src="script.js"></script>
+  </head>
+  <body>
+    <!-- Contexto mínimo para observar entrada e saída da seção extraída. -->
+    <section class="demo-intro" id="demo-start">
+      <p>INFUSION / GALLERY</p>
+      <h1>Expandable Project Gallery</h1>
+      <p>Scroll to explore. This is a standalone demonstration with neutral content.</p>
+    </section>
+    <!-- Componente extraído: estrutura original, conteúdo demonstrativo. -->
+    <section class="container" id="section-cases">
+      <div class="row" data-reveal-group="" data-reveal-targets=".grid-10 &gt; *">
+        <div class="grid-1"></div>
+        <div class="grid-10 flex-center flex-column">
+          <h6 class="uppercase h8">
+            <span class="color-gradient2 bold">[</span> DEMO / EXPERIENCE
+            <span class="color-gradient2 bold">]</span>
+          </h6>
+          <h2 class="text-center mt-1">Selected explorations.</h2>
+          <h5 class="color-gradient text-center" style="max-width: 580px">
+            From concept to experience.
+          </h5>
+          <p class="mt-1 text-center" style="max-width: 580px">
+            A flexible composition combining clear information, thoughtful design and purposeful
+            motion. Replace this demonstration content with your own story.
+          </p>
+        </div>
+        <div class="grid-1"></div>
+      </div>
+
+      <section
+        class="exp-gallery"
+        data-exp-gallery=""
+        aria-label="Explore demo"
+        aria-describedby="exp-gallery-help"
+      >
+        <p class="exp-gallery__sr-only" id="exp-gallery-help">
+          A flexible foundation for your next digital experience.
+        </p>
+        <!-- Nodes persistentes: índice data-gallery-index sequencial, começando em zero. -->
+        <div class="exp-gallery__track" role="group" aria-label="Explore demo">
+          <article class="exp-gallery__card" data-gallery-index="0">
+            <img
+              class="exp-gallery__media"
+              src="assets/images/composition-1.svg"
+              alt="Abstract composition 1"
+              width="1600"
+              height="900"
+              loading="lazy"
+            />
+            <div class="exp-gallery__content">
+              <span class="exp-gallery__label">01</span>
+              <h3 class="exp-gallery__title">Project 01</h3>
+              <p class="exp-gallery__description">
+                An exploration of space, clarity and purposeful design.
+              </p>
+              <a class="exp-gallery__link btn-secondary" href="#demo-end">Explore project</a>
+            </div>
+            <span class="exp-gallery__number" aria-hidden="true">01</span
+            ><button class="exp-gallery__trigger" type="button" aria-label="Project 1"></button>
+          </article>
+          <article class="exp-gallery__card" data-gallery-index="1">
+            <img
+              class="exp-gallery__media"
+              src="assets/images/composition-2.svg"
+              alt="Abstract composition 2"
+              width="1600"
+              height="900"
+              loading="lazy"
+            />
+            <div class="exp-gallery__content">
+              <span class="exp-gallery__label">02</span>
+              <h3 class="exp-gallery__title">Project 02</h3>
+              <p class="exp-gallery__description">
+                An exploration of space, clarity and purposeful design.
+              </p>
+              <a class="exp-gallery__link btn-secondary" href="#demo-end">Explore project</a>
+            </div>
+            <span class="exp-gallery__number" aria-hidden="true">02</span
+            ><button class="exp-gallery__trigger" type="button" aria-label="Project 2"></button>
+          </article>
+          <article class="exp-gallery__card" data-gallery-index="2">
+            <img
+              class="exp-gallery__media"
+              src="assets/images/composition-3.svg"
+              alt="Abstract composition 3"
+              width="1600"
+              height="900"
+              loading="lazy"
+            />
+            <div class="exp-gallery__content">
+              <span class="exp-gallery__label">03</span>
+              <h3 class="exp-gallery__title">Project 03</h3>
+              <p class="exp-gallery__description">
+                An exploration of space, clarity and purposeful design.
+              </p>
+              <a class="exp-gallery__link btn-secondary" href="#demo-end">Explore project</a>
+            </div>
+            <span class="exp-gallery__number" aria-hidden="true">03</span
+            ><button class="exp-gallery__trigger" type="button" aria-label="Project 3"></button>
+          </article>
+          <article class="exp-gallery__card" data-gallery-index="3">
+            <img
+              class="exp-gallery__media"
+              src="assets/images/composition-4.svg"
+              alt="Abstract composition 4"
+              width="1600"
+              height="900"
+              loading="lazy"
+            />
+            <div class="exp-gallery__content">
+              <span class="exp-gallery__label">04</span>
+              <h3 class="exp-gallery__title">Project 04</h3>
+              <p class="exp-gallery__description">
+                An exploration of space, clarity and purposeful design.
+              </p>
+              <a class="exp-gallery__link btn-secondary" href="#demo-end">Explore project</a>
+            </div>
+            <span class="exp-gallery__number" aria-hidden="true">04</span
+            ><button class="exp-gallery__trigger" type="button" aria-label="Project 4"></button>
+          </article>
+          <article class="exp-gallery__card" data-gallery-index="4">
+            <img
+              class="exp-gallery__media"
+              src="assets/images/composition-5.svg"
+              alt="Abstract composition 5"
+              width="1600"
+              height="900"
+              loading="lazy"
+            />
+            <div class="exp-gallery__content">
+              <span class="exp-gallery__label">05</span>
+              <h3 class="exp-gallery__title">Project 05</h3>
+              <p class="exp-gallery__description">
+                An exploration of space, clarity and purposeful design.
+              </p>
+              <a class="exp-gallery__link btn-secondary" href="#demo-end">Explore project</a>
+            </div>
+            <span class="exp-gallery__number" aria-hidden="true">05</span
+            ><button class="exp-gallery__trigger" type="button" aria-label="Project 5"></button>
+          </article>
+          <article class="exp-gallery__card" data-gallery-index="5">
+            <img
+              class="exp-gallery__media"
+              src="assets/images/composition-6.svg"
+              alt="Abstract composition 6"
+              width="1600"
+              height="900"
+              loading="lazy"
+            />
+            <div class="exp-gallery__content">
+              <span class="exp-gallery__label">06</span>
+              <h3 class="exp-gallery__title">Project 06</h3>
+              <p class="exp-gallery__description">
+                An exploration of space, clarity and purposeful design.
+              </p>
+              <a class="exp-gallery__link btn-secondary" href="#demo-end">Explore project</a>
+            </div>
+            <span class="exp-gallery__number" aria-hidden="true">06</span
+            ><button class="exp-gallery__trigger" type="button" aria-label="Project 6"></button>
+          </article>
+          <article class="exp-gallery__card" data-gallery-index="6">
+            <img
+              class="exp-gallery__media"
+              src="assets/images/composition-1.svg"
+              alt="Abstract composition 7"
+              width="1600"
+              height="900"
+              loading="lazy"
+            />
+            <div class="exp-gallery__content">
+              <span class="exp-gallery__label">07</span>
+              <h3 class="exp-gallery__title">Project 07</h3>
+              <p class="exp-gallery__description">
+                An exploration of space, clarity and purposeful design.
+              </p>
+              <a class="exp-gallery__link btn-secondary" href="#demo-end">Explore project</a>
+            </div>
+            <span class="exp-gallery__number" aria-hidden="true">07</span
+            ><button class="exp-gallery__trigger" type="button" aria-label="Project 7"></button>
+          </article>
+          <article class="exp-gallery__card" data-gallery-index="7">
+            <img
+              class="exp-gallery__media"
+              src="assets/images/composition-2.svg"
+              alt="Abstract composition 8"
+              width="1600"
+              height="900"
+              loading="lazy"
+            />
+            <div class="exp-gallery__content">
+              <span class="exp-gallery__label">08</span>
+              <h3 class="exp-gallery__title">Project 08</h3>
+              <p class="exp-gallery__description">
+                An exploration of space, clarity and purposeful design.
+              </p>
+              <a class="exp-gallery__link btn-secondary" href="#demo-end">Explore project</a>
+            </div>
+            <span class="exp-gallery__number" aria-hidden="true">08</span
+            ><button class="exp-gallery__trigger" type="button" aria-label="Project 8"></button>
+          </article>
+        </div>
+        <p
+          class="exp-gallery__sr-only"
+          data-gallery-status=""
+          aria-live="polite"
+          aria-atomic="true"
+        ></p>
+      </section>
+
+      <div class="row bt-gray mt-4" data-reveal-group="">
+        <div class="grid-1"></div>
+        <div class="grid-5">
+          <img
+            src="assets/icons/mark.svg"
+            class="w-auto icon-l"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+          <h3 class="mt-1">Design that moves forward.</h3>
+        </div>
+        <div class="grid-5">
+          <h5 class="color-gradient mt-1">Explore new possibilities.</h5>
+          <p class="mt-1">
+            A flexible composition combining clear information, thoughtful design and purposeful
+            motion. Replace this demonstration content with your own story.
+          </p>
+          <a href="#demo-end" class="btn-secondary mt-3"> Explore </a>
+        </div>
+        <div class="grid-1 disappear"></div>
+      </div>
+    </section>
+    <section class="demo-outro" id="demo-end">
+      <h2>Make it your own.</h2>
+      <p>This is the end of the demonstration. Edit the HTML, CSS and JavaScript in this folder.</p>
+      <a href="#demo-start" class="btn-secondary">Back to start</a>
+    </section>
+  </body>
+</html>

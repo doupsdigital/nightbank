@@ -1,0 +1,33 @@
+{
+  "title": "Typographic Manifesto",
+  "category": "Typography",
+  "subcategory": "Extracted",
+  "description": "Independent neutral adaptation of the original .voltlites-scroll section.",
+  "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "GSAP",
+    "ScrollTrigger",
+    "Lenis",
+    "SplitText"
+  ],
+  "format": "HTML/CSS/JS",
+  "preview": "",
+  "previewHd": "",
+  "source": ".voltlites-scroll",
+  "status": "validated",
+  "validation": {
+    "browser": "Microsoft Edge / Chromium",
+    "viewports": [
+      "1920x1080",
+      "2560x1440",
+      "3840x2160",
+      "820x1180",
+      "390x844",
+      "360x800"
+    ],
+    "reducedMotion": true,
+    "standaloneCopy": true
+  }
+}

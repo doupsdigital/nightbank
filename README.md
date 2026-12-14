@@ -55,4 +55,4 @@ To add one, build the section in `src/components/variants`, pass it to `HomePage
 
 ## Credits
 
-The layout and motion were inspired by the Paybank concept by Nasser Yousef. The template routes adapt sections from a purchased template pack, rebuilt here in React; the original files are not included. The brand, copy and artwork are original. Fonts are Outfit and Geist, and icons are from Lucide.
+The layout and motion were inspired by the Paybank concept by Nasser Yousef. The template routes adapt sections from a purchased template pack, rebuilt here in React. The original files are in `public/infusion-*` for reference; they belong to their authors and the site does not load them. The brand, copy and artwork are original. Fonts are Outfit and Geist, and icons are from Lucide.

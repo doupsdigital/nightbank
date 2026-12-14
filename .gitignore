@@ -39,6 +39,3 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-
-# purchased template sources: reference only, not ours to redistribute
-/public/infusion-*/

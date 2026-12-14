@@ -1,0 +1,32 @@
+{
+  "title": "Expandable Project Gallery",
+  "category": "Gallery",
+  "subcategory": "Extracted",
+  "description": "Independent neutral adaptation of the original #section-cases section.",
+  "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "GSAP",
+    "ScrollTrigger",
+    "Lenis"
+  ],
+  "format": "HTML/CSS/JS",
+  "preview": "",
+  "previewHd": "",
+  "source": "#section-cases",
+  "status": "validated",
+  "validation": {
+    "browser": "Microsoft Edge / Chromium",
+    "viewports": [
+      "1920x1080",
+      "2560x1440",
+      "3840x2160",
+      "820x1180",
+      "390x844",
+      "360x800"
+    ],
+    "reducedMotion": true,
+    "standaloneCopy": true
+  }
+}
